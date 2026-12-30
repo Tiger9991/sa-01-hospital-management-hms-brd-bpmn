@@ -1,0 +1,4 @@
+ReqID,Description,Priority,UATCase,Status
+HMS-FR-01,"Verify patient insurance eligibility in < 2s prior to encounter confirmation",High,UAT-TC-01,Baseline Approved
+HMS-FR-02,"Enforce role-based audit logging on all EMR modifications",Critical,UAT-TC-04,Baseline Approved
+HMS-FR-03,"Prevent duplicate lab/radiology order submission within same encounter window",High,UAT-TC-07,Baseline Approved
